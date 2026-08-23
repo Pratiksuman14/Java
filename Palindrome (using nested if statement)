@@ -1,0 +1,27 @@
+import java.util.*;
+class Number 
+{
+    //function check palindrome number 
+    void findPalindrome()
+    {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a number");
+        int n = sc.nextInt();
+        if(n>10 && n<=99)
+        {
+            System.out.println(n+ " Is a two digit number");
+            if(n%11==0)
+            {
+                System.out.println(n+ "Is a Palindrome");
+            }
+            else 
+            {
+                System.out.println(n+ "Is not a Palindrome");  
+            }
+        }
+        else 
+        {
+            System.out.println(n+ "Is not a digit number");
+        }
+    }
+}
