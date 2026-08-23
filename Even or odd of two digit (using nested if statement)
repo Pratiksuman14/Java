@@ -1,0 +1,27 @@
+import java.util.*;
+class Number 
+{
+    //function check even or odd
+    void findEvenOrOdd()
+    {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a number");
+        int n = sc.nextInt();
+        if(n>10 && n<=99)
+        {
+            System.out.println(n+ " Is a two digit number");
+            if(n%2==0)
+            {
+                System.out.println(n+ "Is an even number");
+            }
+            else 
+            {
+                System.out.println(n+ "Is an odd number");  
+            }
+        }
+        else 
+        {
+            System.out.println(n+ "Is not a two digit number");
+        }
+    }
+}
