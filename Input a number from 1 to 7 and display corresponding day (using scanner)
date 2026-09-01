@@ -1,0 +1,43 @@
+import java.util.*;
+class Day
+{
+    //Function to display day
+    void displayDay()
+    {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a number from 1 to 7");
+        int d = sc.nextInt();
+        if(d==1)
+        {
+            System.out.println("Monday");
+        }
+        else if(d==2)
+        {
+            System.out.println("Tuesday");
+        }
+        else if(d==3)
+        {
+            System.out.println("Wednesday");
+        }
+        else if(d==4)
+        {
+            System.out.println("Thursday");
+        }
+        else if(d==5)
+        {
+            System.out.println("Friday");
+        }
+        else if(d==6)
+        {
+            System.out.println("Saturday");
+        }
+        else if(d==7)
+        {
+            System.out.println("Sunday");
+        }
+        else
+        {
+            System.out.println("Invaild Input");
+        }
+    }
+}
