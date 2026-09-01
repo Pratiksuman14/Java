@@ -1,0 +1,27 @@
+import java.util.*;
+class Highest
+{
+    //Function to find the highest
+    void findHighest()
+    {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter three numbers:");
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+        int h;
+        if(a > b && a > c)
+        {
+            h = a;
+        }    
+        else if(b > a && b > c)
+        {
+            h = b;
+        }
+        else
+        {
+            h = c;
+        }
+        System.out.println("Highest number = " + h);
+    }
+}
