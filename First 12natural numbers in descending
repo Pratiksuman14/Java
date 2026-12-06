@@ -1,0 +1,14 @@
+class Number
+{
+    //fuction to display  numbers
+    void displayNaturalNumbers()
+    {
+        int i = 12;
+        System.out.Println("First 12 natural number in descending order");
+        while(i>=1)
+        {
+            System.out.println(i);
+            i--;
+        }
+    }
+}
