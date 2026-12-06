@@ -1,0 +1,18 @@
+import java.util.*;
+class Number
+{
+    //fuction to display numbers till a limit
+    void displayNaturalNumber()
+    {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a limit:");
+        int n = sc.nextInt();
+        int i = 1;
+        System.out.println("Nautal numbers up to "+n+" are :");
+        while(i<=n)
+        {
+            System.out.println(i);
+            i++;
+        }
+    }
+}
