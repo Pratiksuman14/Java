@@ -1,0 +1,14 @@
+class Number
+{
+    //fuction to display even number
+    void displayEvenNumber()
+    {
+        int i = 1, e = 2;
+        while(i<=10)
+        {
+            System.out.println(e);
+            e=e+2;
+            i++;
+        }
+    }
+}
