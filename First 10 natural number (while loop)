@@ -1,0 +1,14 @@
+class Number
+{
+    //fuction to display number
+    void displayNaturalNumber()
+    {
+        int i = 1;
+        System.out.println("First 10 natural number");
+        while(i<=10)
+        {
+            System.out.println(i);
+            i++;
+        }
+    }
+}
